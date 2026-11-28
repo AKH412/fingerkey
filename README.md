@@ -4,7 +4,7 @@
 
 <p align="center"><img src="assets/demo.gif" alt="How FingerKey works (concept animation)" width="80%"></p>
 
-Unlock your **Windows 11** PC with your **Android phone's fingerprint**, over **Bluetooth**.
+Unlock your **Windows 10 11** PC with your **Android phone's fingerprint**, over **Bluetooth**.
 
 > 🇪🇬 الشرح بالعربي: [README-AR.md](README-AR.md)
 
