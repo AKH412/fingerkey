@@ -1,0 +1,4 @@
+LIBRARY FingerKeyProvider
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE

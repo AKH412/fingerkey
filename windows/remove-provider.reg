@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+; Emergency removal of FingerKey. Double-click (e.g. from Safe Mode) and reboot.
+
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Authentication\Credential Providers\{B3A1F0D4-6C2E-4F58-9D7A-1E4C5A8B2F90}]
+
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Classes\CLSID\{B3A1F0D4-6C2E-4F58-9D7A-1E4C5A8B2F90}]
