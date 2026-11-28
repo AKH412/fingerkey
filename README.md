@@ -2,7 +2,7 @@
 
 # FingerKey
 
-Unlock your **Windows 11** PC with your **Android phone's fingerprint**, over **Bluetooth**.
+Unlock your **Windows 11,10** PC with your **Android phone's fingerprint**, over **Bluetooth**.
 
 > 🇪🇬 الشرح بالعربي: [README-AR.md](README-AR.md)
 
