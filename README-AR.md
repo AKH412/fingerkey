@@ -1,4 +1,4 @@
-# FingerKey — افتح لابتوب ويندوز 11 ببصمة موبايل الأندرويد
+# FingerKey — افتح لابتوب ويندوز 11 و10 ببصمة موبايل الأندرويد
 
 <p align="center"><img src="assets/banner.png" alt="FingerKey" width="100%"></p>
 
